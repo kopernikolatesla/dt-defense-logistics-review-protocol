@@ -3,7 +3,7 @@
 **Digital Twins in Defence Logistics: A Systematic Literature Review and Bibliometric Analysis from an Industry 5.0 Perspective — Review Protocol**
 
 - Yazar / Author: Mehmet Çakır (ORCID 0000-0003-0533-7860)
-- Sürüm / Version: 1.0.0
+- Sürüm / Version: 1.1.0 (ilk kayıt 1.0.0: 16 Aralık 2026; değişiklikler Bölüm 10'da)
 - Kayıt tarihi / Registration date: 16 Aralık 2026
 - Lisans / Licence: CC BY 4.0
 - Raporlama rehberi / Reporting guideline: PRISMA 2020; protokol PRISMA-P 2015 maddelerine göre hazırlanmıştır.
@@ -40,6 +40,7 @@ Dijital ikiz yayınları 2022'den bu yana hızla artıyor, ancak savunma lojisti
 4. Sivil havacılık MRO çalışmaları (askeri hava araçlarının bakım ve idamesi dahildir).
 5. Tıbbi ve muharebe yaralı bakımı çalışmaları.
 6. Editöryal, özet, tam metnine erişilemeyen kayıtlar.
+7. Şüpheli yayıncı: yayımlandığı dergi ya da konferans kitabı Web of Science Core Collection (SCIE, SSCI, ESCI, CPCI), Scopus, DOAJ veya TR Dizin'in hiçbirinde dizinlenmeyen kayıtlar (sürüm 1.1.0 ile eklendi). Dizin durumu tam metin aşamasında, karar tarihinde kontrol edilir.
 
 ## 4. Bilgi kaynakları ve arama
 
@@ -127,6 +128,8 @@ Bu ön eleme ölçütlerin netleştirilmesinde kullanıldı; nihai analize dahil
 ## 10. Değişiklikler
 
 Protokolden sapmalar makalede gerekçesiyle raporlanır ve bu depoda yeni sürüm olarak kaydedilir.
+
+**Sürüm 1.1.0 (16 Aralık 2026):** Dışlama ölçütlerine 7. madde (şüpheli yayıncı) eklendi. Gerekçe: tam metin aşamasının başında, hiçbir tanınmış dizinde yer almayan dergilerde yayımlanmış bazı kayıtların sentezi yanıltabilecek nitelikte olduğu görüldü. Ölçüt, kaydın içeriğine göre değil, yalnızca yayımlandığı yerin dizin durumuna göre uygulanır. Bu değişiklikten önce verilmiş hiçbir dahil etme kararı geri alınmamıştır; ölçüt tam metin aşamasındaki tüm kayıtlara aynı şekilde uygulanır.
 
 ## 11. Etik, finansman, çıkar çatışması
 

@@ -6,7 +6,7 @@ authors:
     given-names: "Mehmet"
     orcid: "https://orcid.org/0000-0003-0533-7860"
 abstract: "Pre-registered protocol (PRISMA-P 2015) for a single-author systematic literature review and bibliometric analysis of digital twin applications in defence and military logistics, coded by logistics function, the three Industry 5.0 principles (human-centricity, sustainability, resilience), twin level and maturity. Sources: Web of Science Core Collection, IEEE Xplore, OpenAlex, DTIC and NATO STO grey literature. Includes search strings, eligibility criteria, the coding form and a transparency statement on the pre-registration scoping search (16 December 2026). Protocol text in Turkish with an English summary."
-version: 1.0.0
+version: 1.1.0
 date-released: 2026-12-16
 license: CC-BY-4.0
 repository-code: "https://github.com/kopernikolatesla/dt-defense-logistics-review-protocol"
